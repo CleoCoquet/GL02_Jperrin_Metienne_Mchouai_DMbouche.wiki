@@ -10,13 +10,14 @@ L'interface de programmation des salles de classe est un programme en ligne de c
 ## Installation
 
 
-Comme nous l'avons mentionné, l'interface de programmation des salles de classe ne nécessite pas d'étapes d'installation supplémentaires. Les utilisateurs peuvent cloner le dépôt et commencer à l'utiliser directement.
+Comme nous l'avons mentionné, l'interface de programmation des salles de classe nécessite d'étapes d'installation supplémentaires. Les utilisateurs peuvent cloner le dépôt et commencer à l'utiliser directement.
 
 
 ```bash
 $ git clone https://github.com/your-username/classroom-scheduler.git
 $ cd classroom-scheduler
 $ ./scheduler-cli
+$ npm install readline-sync
 ```
 
 
